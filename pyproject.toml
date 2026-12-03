@@ -7,7 +7,7 @@ name = "paperposter"
 version = "0.1.0"
 description = "Turn your research paper into a movie-style one-sheet poster."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Anh Nguyen" }]
 keywords = ["poster", "research", "arxiv", "academic", "movie poster", "conference"]
