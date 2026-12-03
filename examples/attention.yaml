@@ -1,0 +1,60 @@
+title: "Attention Is All You Need"
+tagline: "No recurrence. No mercy."
+theme: rain
+rain_text: "softmax(QKᵀ/√d)V  Q K V  MultiHead(Q,K,V)  sin(pos/10000^(2i/d))"
+seed: 11
+
+# AI key art: uncomment, then `export OPENAI_API_KEY=...` (or provider: gemini + GEMINI_API_KEY).
+# Preview the exact prompt first with:  paperposter art examples/attention.yaml --dry-run
+# ai_art:
+#   provider: openai
+#   prompt: >-
+#     a vast dark hall of glowing words, each connected to every other by
+#     threads of light of different brightness, one word at the centre
+abstract: >-
+  The dominant sequence transduction models are based on complex recurrent or
+  convolutional neural networks. We propose a new simple network architecture,
+  the Transformer, based solely on attention mechanisms, dispensing with
+  recurrence and convolutions entirely.
+
+top_line: "From the lab that brought you Seq2Seq"
+quotes:
+  - {text: "Recurrence is dead.", source: "Reviewer 1", stars: 5}
+  - {text: "I attended to every word", source: "Reviewer 2", stars: 5}
+  - {text: "Needs more positional encoding", source: "Reviewer 3", stars: 4}
+laurels:
+  - {top: "Official Selection", main: "NIPS 2017", bottom: "Long Beach"}
+
+authors: ["Ashish Vaswani", "Noam Shazeer", "Niki Parmar", "Jakob Uszkoreit",
+          "Llion Jones", "Aidan N. Gomez", "Łukasz Kaiser", "Illia Polosukhin"]
+studio: "Google Brain"
+lab: "Multi-Head Pictures"
+credits:
+  "encoding by": "Sines and Cosines"
+  "normalization by": "LayerNorm"
+  "music by": "Softmax"
+
+release: "December 2017"
+venue: "NIPS"
+rating:
+  grade: "R"
+  text: "Rated R for Relentless self-attention and the Removal of recurrence"
+url: "arxiv.org/abs/1706.03762"
+hashtag: "#AttentionIsAllYouNeed"
+fine_print: "The Transformer: a model architecture based solely on attention mechanisms"
+
+# Everything except `title` is optional; leave a field out and it disappears.
+# Use "\n" in the title to force a line break. `credits` values can be lists.
+# Your own image instead of procedural art (graded to the theme):
+#   key_art: figure.png
+#   key_art_grade: duotone        # duotone | mono | tint | none
+#   key_art_focus: [0.5, 0.4]     # crop focus point
+# Style overrides:
+#   accent: "#ff3b3b"
+#   accent2: "#2de2ff"
+#   title_colors: ["#ffffff", "#9aa"]   # vertical gradient stops
+#   title_glow: "#ff00aa"               # or null to disable
+#   title_font: michroma                # anton | monoton | chakra | michroma | stencil | cinzel | bebas | path/to/font.ttf
+#   text_color: "#eeeeee"
+#   grain: 1.0
+#   width: 1350

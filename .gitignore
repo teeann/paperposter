@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+*.png
+!docs/*.png
+poster.yaml
+.paperposter/
+*-art*.png
